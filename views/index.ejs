@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/style.css">
+  <title> Home </title>
+</head>
+
+<body>
+
+  <%- include('partials/header') %>
+  <h1>Messages</h1>
+
+  <% messages.forEach(msg => { %>
+  <div class="message">
+    <h3><%= msg.title %></h3>
+    <p><%= msg.msg_content %></p>
+
+    <% if (locals.currentUser && currentUser.membership_status) { %>
+    <small>
+      By <%= msg.first_name %> <%= msg.last_name %> —
+      <%= msg.timestamp.toLocaleString() %>
+    </small>
+    <% } else { %>
+    <small><%= msg.timestamp.toLocaleString() %></small>
+    <% } %>
+
+    <% if (locals.currentUser && currentUser.is_admin) { %>
+    <form method="POST" action="/messages/<%= msg.id %>/delete">
+      <button type="submit">Delete</button>
+    </form>
+    <% } %>
+  </div>
+  <% }) %>
+</body>
+
+</html>

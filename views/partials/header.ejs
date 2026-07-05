@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/style.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <header>
+    <h2>Members Only</h2>
+
+    <nav>
+      <% if (locals.currentUser) { %>
+      <span>Welcome <%= currentUser.first_name %> to the club</span>
+      <a href="/new-message">New Message</a>
+      <a href="/logout">Logout</a>
+
+      <% if (!currentUser.membership_status) { %>
+      <a href="/join">Join the Club</a>
+      <% } %>
+      <% if (!currentUser.is_admin) { %>
+      <a href="/admin">Become Admin</a>
+      <% } %>
+
+      <% } else { %>
+      <a href="/login">Login</a>
+      <a href="/signup">Sign Up</a>
+      <% } %>
+    </nav>
+  </header>
+
+</body>
+
+</html>

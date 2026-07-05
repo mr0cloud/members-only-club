@@ -1,0 +1,166 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-family: "Courier New", Consolas, monospace;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  color: #58a6ff;
+}
+
+a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #79c0ff;
+  text-decoration: underline;
+}
+
+/* ---------- Header / Nav ---------- */
+header {
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+  padding: 1rem 2rem;
+}
+
+header h2 {
+  margin: 0 0 0.5rem 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+nav span {
+  color: #8b949e;
+}
+
+nav a {
+  border: 1px solid #30363d;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: #1f6feb;
+  color: #ffffff;
+  border-color: #1f6feb;
+  text-decoration: none;
+}
+
+/* ---------- Main content ---------- */
+main, body > h1 {
+  padding: 0 2rem;
+}
+
+/* ---------- Forms ---------- */
+form {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 1.5rem;
+  max-width: 400px;
+  margin: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+label {
+  color: #8b949e;
+  font-size: 0.9rem;
+}
+
+input {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+input:focus {
+  outline: none;
+  border-color: #58a6ff;
+}
+
+button {
+  background-color: #1f6feb;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #388bfd;
+}
+
+/* ---------- Messages ---------- */
+.message {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 1rem 1.5rem;
+  margin: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.message:hover {
+  border-color: #58a6ff;
+}
+
+.message h3 {
+  margin-top: 0;
+}
+
+.message small {
+  color: #8b949e;
+}
+
+.message form {
+  margin: 0.8rem 0 0 0;
+  padding: 0;
+  border: none;
+  background: none;
+  max-width: none;
+}
+
+.message button {
+  background-color: #da3633;
+  padding: 0.4rem 0.8rem;
+
+  align-self: flex-end;
+}
+
+.message button:hover {
+  background-color: #f85149;
+}
+
+/* ---------- Errors ---------- */
+ul {
+  padding: 0 2rem;
+  list-style: none;
+}
+
+li[style], p[style] {
+  color: #f85149 !important;
+}
